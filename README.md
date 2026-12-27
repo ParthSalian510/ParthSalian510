@@ -32,7 +32,7 @@ India gives organisations six hours to report a cyber incident to CERT-In. Pract
 
 [**Code and how to run it**](https://github.com/ParthSalian510/stillreads)
 
-Scrolls through your web page and shows where the words are hard to read against the picture behind them. For pages with 3D, film or large pictures. On my own portfolio it found 10 texts I had missed. It is new and has met few real pages.
+Scrolls through your web page and shows where the words are hard to read against the picture behind them. For pages with 3D, film or large pictures. On my own portfolio it found 10 texts below the W3C contrast rule. It is new and has met few real pages.
 
 **You can help without writing code:** [run it on a page you made and tell me where it was wrong](https://github.com/ParthSalian510/stillreads/issues/5).
 
