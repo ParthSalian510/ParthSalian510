@@ -20,6 +20,14 @@ Tells you when a log source goes quiet: which one, since when, and how unusual t
 
 **The most useful thing you can send** is [a false alarm or a silence it missed](https://github.com/ParthSalian510/lastheard/issues/new/choose).
 
+### First Six Hours
+
+[**Try it**](https://parthsalian510.github.io/first-six-hours/) · [Code](https://github.com/ParthSalian510/first-six-hours)
+
+India gives organisations six hours to report a cyber incident to CERT-In. Practise that on a made-up one, or write your report when it is real. Nothing you type leaves the page. It is new and is not legal advice.
+
+**You can help without writing code:** [play an incident and tell me what feels wrong](https://github.com/ParthSalian510/first-six-hours/issues/3), or [report a rule that is out of date](https://github.com/ParthSalian510/first-six-hours/issues/new?template=wrong-rule.yml).
+
 ### More
 
 I build with Claude, and I say so in each project. In 2026 I volunteered to lead a team of 12 in my company's first AI adoption program.
