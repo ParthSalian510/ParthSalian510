@@ -1,0 +1,19 @@
+# Parth Salian
+
+I deploy a security platform (SIEM) in banks, government bodies and large enterprises, and connect their systems' logs to it. Since 2023 I have configured and checked 300+ integrations.
+
+Here I build free tools for people who do the same work.
+
+### Linefit
+
+[**Try it**](https://parthsalian510.github.io/linefit/) · [Code](https://github.com/ParthSalian510/linefit)
+
+Paste log lines and a Fluent Bit parser, and see which lines do not fit and where each one stops. It runs in your browser and sends nothing anywhere. Every change is compared with real Fluent Bit.
+
+**You can help without writing code:** [add a parser for a log you know](https://github.com/ParthSalian510/linefit/blob/main/CONTRIBUTING.md), or [tell me where it got a line wrong](https://github.com/ParthSalian510/linefit/issues/new/choose).
+
+### More
+
+I build with Claude, and I say so in each project. In 2026 I volunteered to lead a team of 12 in my company's first AI adoption program.
+
+[Portfolio](https://parth-salian.parthsalian.workers.dev) · [Resume](https://parth-salian.parthsalian.workers.dev/Parth_Salian_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/parth-salian-78b52a243) · [Email](mailto:portfolioparth.b9xz30@bumpmail.io)
