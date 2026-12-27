@@ -2,7 +2,7 @@
 
 I deploy a security platform (SIEM) in banks, government bodies and large enterprises, and connect their systems' logs to it. Since 2023 I have configured and checked 300+ integrations.
 
-Here I build free tools for people who do the same work.
+Here I build free tools, mostly for people who do the same work.
 
 ### Linefit
 
@@ -27,6 +27,14 @@ Tells you when a log source goes quiet: which one, since when, and how unusual t
 India gives organisations six hours to report a cyber incident to CERT-In. Practise that on a made-up one, or write your report when it is real. Nothing you type leaves the page. It is new and is not legal advice.
 
 **You can help without writing code:** [play an incident and tell me what feels wrong](https://github.com/ParthSalian510/first-six-hours/issues/3), or [report a rule that is out of date](https://github.com/ParthSalian510/first-six-hours/issues/new?template=wrong-rule.yml).
+
+### Stillreads
+
+[**Code and how to run it**](https://github.com/ParthSalian510/stillreads)
+
+Scrolls through your web page and shows where the words are hard to read against the picture behind them. For pages with 3D, film or large pictures. On my own portfolio it found 10 texts I had missed. It is new and has met few real pages.
+
+**You can help without writing code:** [run it on a page you made and tell me where it was wrong](https://github.com/ParthSalian510/stillreads/issues/1).
 
 ### More
 
