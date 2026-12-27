@@ -34,7 +34,7 @@ India gives organisations six hours to report a cyber incident to CERT-In. Pract
 
 Scrolls through your web page and shows where the words are hard to read against the picture behind them. For pages with 3D, film or large pictures. On my own portfolio it found 10 texts I had missed. It is new and has met few real pages.
 
-**You can help without writing code:** [run it on a page you made and tell me where it was wrong](https://github.com/ParthSalian510/stillreads/issues/1).
+**You can help without writing code:** [run it on a page you made and tell me where it was wrong](https://github.com/ParthSalian510/stillreads/issues/5).
 
 ### More
 
