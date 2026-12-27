@@ -12,6 +12,14 @@ Paste log lines and a Fluent Bit parser, and see which lines do not fit and wher
 
 **You can help without writing code:** [add a parser for a log you know](https://github.com/ParthSalian510/linefit/blob/main/CONTRIBUTING.md), or [tell me where it got a line wrong](https://github.com/ParthSalian510/linefit/issues/new/choose).
 
+### Lastheard
+
+[**Code and an example to run**](https://github.com/ParthSalian510/lastheard)
+
+Tells you when a log source goes quiet: which one, since when, and how unusual that is for it. It sits beside Fluent Bit, learns when each source normally speaks, and never sees your logs. It is new and has been tested on made-up networks only.
+
+**The most useful thing you can send** is [a false alarm or a silence it missed](https://github.com/ParthSalian510/lastheard/issues/new/choose).
+
 ### More
 
 I build with Claude, and I say so in each project. In 2026 I volunteered to lead a team of 12 in my company's first AI adoption program.
