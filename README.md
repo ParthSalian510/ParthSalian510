@@ -36,6 +36,14 @@ Scrolls through your web page and shows where the words are hard to read against
 
 **You can help without writing code:** [run it on a page you made and tell me where it was wrong](https://github.com/ParthSalian510/stillreads/issues/5).
 
+### Skills for small tools
+
+[**Code and how to install**](https://github.com/ParthSalian510/skills-for-small-tools)
+
+Three skills for Claude Code, from building the tools above: publish a small project, test a page in a real browser, and write an honest launch post. I compared each one with plain Claude. One clearly helps, one helps a little, and one made no clear difference. The numbers are in the README.
+
+**You can help without writing code:** [tell me where a skill went wrong](https://github.com/ParthSalian510/skills-for-small-tools/blob/main/CONTRIBUTING.md).
+
 ### More
 
 I build with Claude, and I say so in each project. In 2026 I volunteered to lead a team of 12 in my company's first AI adoption program.
